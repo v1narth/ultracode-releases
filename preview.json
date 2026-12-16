@@ -1,4 +1,4 @@
 {
-  "payload": "{\"version\":\"0.2.9-preview.1\",\"pub_date\":\"2026-12-15T22:06:26.943Z\",\"notes_url\":\"https://github.com/v1narth/ultracode-releases/releases/tag/v0.2.9-preview.1\",\"assets\":{\"darwin-arm64\":{\"url\":\"https://github.com/v1narth/ultracode-releases/releases/download/v0.2.9-preview.1/Ultra-Chat-darwin-arm64.zip\",\"sha256\":\"ec5a0b816a9865f8417feb4e47cc51683828c365630028e0d3a3388ac8061177\",\"size\":77433664}}}",
-  "signature": "MDH/PXYx88HkKAPjBneAGekdPDakP1+pYMDQNOAwToH+m63XPLtQXeOJfLE6P07njUKXAa9+FDPhkW8KwxaMCQ=="
+  "payload": "{\"version\":\"0.2.9\",\"pub_date\":\"2026-12-16T09:10:24.054Z\",\"notes_url\":\"https://github.com/v1narth/ultracode-releases/releases/tag/v0.2.9\",\"assets\":{\"darwin-arm64\":{\"url\":\"https://github.com/v1narth/ultracode-releases/releases/download/v0.2.9/Ultra-Chat-darwin-arm64.zip\",\"sha256\":\"4fc9660839ac0b29a27d3c79a79b014ca82f1ece72ebb344456942351ac789a7\",\"size\":77615845}}}",
+  "signature": "qI3ytOORUB/B16DRf3Vr+eK2KyR9vtsd+YmhKu3Z/x2Ub6z+PVYiHUQr75JnTpUEg2er+LOgv1IOwsmubOk7AQ=="
 }
