@@ -1,0 +1,4 @@
+{
+  "payload": "{\"version\":\"0.2.20\",\"pub_date\":\"2026-12-24T15:41:31.135Z\",\"notes_url\":\"https://github.com/v1narth/ultracode-releases/releases/tag/v0.2.20\",\"assets\":{\"electron-win32-x64\":{\"url\":\"https://github.com/v1narth/ultracode-releases/releases/download/v0.2.20/Tilde-Code-Electron-Setup-win32-x64.exe\",\"sha256\":\"8fd35692389295638a3cffe060a830aa50b51821f89fbd123b332ea839ef5881\",\"size\":153039867}}}",
+  "signature": "9huWZg1+ns+5Pv4AobUiJeJwPKVwPfVndLm5TMiRmIpo2BPDpL8A+TYvKseS5JJ6xJOEQr3GQ3++g0e93ECfDA=="
+}
