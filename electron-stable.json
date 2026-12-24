@@ -1,0 +1,4 @@
+{
+  "payload": "{\"version\":\"0.2.20\",\"pub_date\":\"2026-12-24T15:41:34.703Z\",\"notes_url\":\"https://github.com/v1narth/ultracode-releases/releases/tag/v0.2.20\",\"assets\":{\"electron-darwin-arm64\":{\"url\":\"https://github.com/v1narth/ultracode-releases/releases/download/v0.2.20/Tilde-Code-Electron-darwin-arm64.zip\",\"sha256\":\"d5a85e5c78fee6ea1d4c72b1549d17f30c044245fd5f799f5338a26ffb34ffbe\",\"size\":179017152}}}",
+  "signature": "1LqFe8AeclWj+LOcThaXrV0RNJ6B7ZcmmyjX1woHFsVisNcvCgsDeMLvw++DAPqVFHArwqCFJdVWURnTovrKDg=="
+}
