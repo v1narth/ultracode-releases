@@ -1,4 +1,4 @@
 {
-  "payload": "{\"version\":\"0.2.19\",\"pub_date\":\"2026-12-22T09:58:45.007Z\",\"notes_url\":\"https://github.com/v1narth/ultracode-releases/releases/tag/v0.2.19\",\"assets\":{\"darwin-arm64\":{\"url\":\"https://github.com/v1narth/ultracode-releases/releases/download/v0.2.19/Tilde-Code-darwin-arm64.zip\",\"sha256\":\"a4d75696d254d45ce94eaaf26f736db7a6c97154816f1f834bc440632a695f10\",\"size\":81794442}}}",
-  "signature": "Q61czPH048hX0S9NKqSWPtC25DOzKZ8gSloabx8wTOdNvINuMY2tJJypBTbJwyPl1by8G2s3Djwu7hrNwSBODQ=="
+  "payload": "{\"version\":\"0.2.22\",\"pub_date\":\"2026-12-26T21:43:17.183Z\",\"notes_url\":\"https://github.com/v1narth/ultracode-releases/releases/tag/v0.2.22\",\"assets\":{\"darwin-arm64\":{\"url\":\"https://github.com/v1narth/ultracode-releases/releases/download/v0.2.22/Tilde-Code-darwin-arm64.zip\",\"sha256\":\"2177f62af278a69b51e824c62ec3fdbca33819bc9fc37f67b4999cb4905c69ee\",\"size\":178999097}}}",
+  "signature": "uE1VBbdF0d8Bb5F7G34Oo1M4mhMVO60ju/GhsgjQ0Hq+7IDe+ckr2r/FLeqi72bEsARUbHcSfgj1ySR65v57AA=="
 }
